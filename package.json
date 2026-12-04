@@ -9,6 +9,7 @@
   },
   "exports": {
     ".": {
+      "types": "./types/index.d.mts",
       "import": "./src/index.mjs"
     }
   },
@@ -32,6 +33,7 @@
     "README*",
     "LICENSE*",
     "src",
+    "types",
     "scripts"
   ],
   "license": "MIT",
